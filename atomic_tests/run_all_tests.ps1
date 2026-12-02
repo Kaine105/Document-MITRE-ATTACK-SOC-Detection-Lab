@@ -12,8 +12,8 @@ param(
 $techniques = @(
     @{ ID = "T1059.001"; Tests = @(1); Name = "PowerShell Encoded Command" },
     @{ ID = "T1547.001"; Tests = @(1); Name = "Registry Run Key Persistence" },
-    @{ ID = "T1078";     Tests = @(1); Name = "Valid Accounts - Local Admin" },
-    @{ ID = "T1562.001"; Tests = @(1); Name = "Disable Windows Defender" },
+    @{ ID = "T1078.003"; Tests = @(1); Name = "New Local Admin Account" },
+    @{ ID = "T1082"; Tests = @(1); Name = "System Information Discovery" },
     @{ ID = "T1003.001"; Tests = @(1); Name = "LSASS Memory Dump" }
 )
 
