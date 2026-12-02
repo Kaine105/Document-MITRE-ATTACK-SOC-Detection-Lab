@@ -31,7 +31,7 @@
 
 ## 📁 Repository Contents
 
-- `project_documentation/` — Per-rule & Atomic test result documentation
+- `project_documentation/` — Detection rule & Atomic test result documentation
 - `navigator/` — ATT&CK Navigator JSON layer (import at attack.mitre.org/navigator)
 - `atomic_tests/` — PowerShell scripts to run all tests
 - `detection_rules/` — Kibana NDJSON export
